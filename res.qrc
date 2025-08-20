@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/Login.png</file>
+        <file>style/stylesheet.qss</file>
+    </qresource>
+</RCC>
